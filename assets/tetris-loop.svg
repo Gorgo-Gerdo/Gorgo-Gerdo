@@ -58,14 +58,14 @@
     <g transform="translate(0 -60)">
       <animateTransform attributeName="transform" type="translate" values="0 -60;0 -60;0 280;0 280;0 -60" keyTimes="0;.03;.27;.93;1" dur="32s" repeatCount="indefinite"/>
       <g transform="rotate(90 30 20)" fill="#b68cff" stroke="#e8dcff" stroke-opacity=".55">
-        <animateTransform attributeName="transform" type="rotate" values="90 30 20;90 30 20;0 30 20;0 30 20;90 30 20" keyTimes="0;.06;.09;.93;1" dur="32s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" values="90 30 20;90 30 20;0 30 20;0 30 20;90 30 20" keyTimes="0;.08;.11;.93;1" dur="32s" repeatCount="indefinite"/>
         <path d="M20 0h18v18H20z M0 20h18v18H0z M20 20h18v18H20z M40 20h18v18H40z"/>
       </g>
     </g>
     <g transform="translate(120 -60)">
       <animateTransform attributeName="transform" type="translate" values="120 -60;120 -60;120 280;120 280;120 -60" keyTimes="0;.18;.42;.93;1" dur="32s" repeatCount="indefinite"/>
       <g fill="#e9b86c" stroke="#fff0ca" stroke-opacity=".55">
-        <animateTransform attributeName="transform" type="rotate" values="0 20 20;0 20 20;90 20 20;90 20 20;0 20 20" keyTimes="0;.21;.24;.93;1" dur="32s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" values="0 20 20;0 20 20;90 20 20;90 20 20;0 20 20" keyTimes="0;.24;.27;.93;1" dur="32s" repeatCount="indefinite"/>
         <path d="M0 0h18v18H0z M0 20h18v18H0z M0 40h18v18H0z M20 40h18v18H20z"/>
       </g>
     </g>
@@ -78,7 +78,7 @@
     <g transform="translate(80 -80)">
       <animateTransform attributeName="transform" type="translate" values="80 -80;80 -80;80 320;80 320;80 -80" keyTimes="0;.58;.83;.93;1" dur="32s" repeatCount="indefinite"/>
       <g fill="url(#teal)" stroke="#d5fffb" stroke-opacity=".65">
-        <animateTransform attributeName="transform" type="rotate" values="0 10 40;0 10 40;90 10 40;0 10 40;0 10 40" keyTimes="0;.62;.66;.70;1" dur="32s" repeatCount="indefinite"/>
+        <animateTransform attributeName="transform" type="rotate" values="0 10 40;0 10 40;90 10 40;0 10 40;0 10 40" keyTimes="0;.68;.72;.76;1" dur="32s" repeatCount="indefinite"/>
         <path d="M0 0h18v18H0z M0 20h18v18H0z M0 40h18v18H0z M0 60h18v18H0z"/>
       </g>
     </g>
