@@ -6,7 +6,7 @@
 
 Building tools, experimenting with ideas, and learning by making things work.
 
-<img src="./assets/tetris-loop.gif" alt="A looping retro Tetris animation with rotating pieces, smooth falling, next-piece preview, and a four-line clear" width="100%" />
+<img src="./assets/tetris-loop.svg" alt="A looping retro Tetris animation with rotating pieces, smooth falling, next-piece preview, and a four-line clear" width="100%" />
 
 </div>
 
