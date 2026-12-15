@@ -48,11 +48,14 @@
 <g transform="translate(266 38)">
   <rect width="200" height="400" rx="4" fill="#09121b"/>
   <rect width="200" height="400" fill="url(#grid)"/>
+  <g opacity="1">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.87;.91;.97;1" dur="32s" repeatCount="indefinite"/>
   <path d="M0 320h18v18h-18z M20 320h18v18h-18z M40 320h18v18h-18z M60 320h18v18h-18z M100 320h18v18h-18z M120 320h18v18h-18z M140 320h18v18h-18z M160 320h18v18h-18z M180 320h18v18h-18z M0 340h18v18h-18z M20 340h18v18h-18z M40 340h18v18h-18z M60 340h18v18h-18z M100 340h18v18h-18z M120 340h18v18h-18z M140 340h18v18h-18z M160 340h18v18h-18z M180 340h18v18h-18z M0 360h18v18h-18z M20 360h18v18h-18z M40 360h18v18h-18z M60 360h18v18h-18z M100 360h18v18h-18z M120 360h18v18h-18z M140 360h18v18h-18z M160 360h18v18h-18z M180 360h18v18h-18z M0 380h18v18h-18z M20 380h18v18h-18z M40 380h18v18h-18z M60 380h18v18h-18z M100 380h18v18h-18z M120 380h18v18h-18z M140 380h18v18h-18z M160 380h18v18h-18z M180 380h18v18h-18z" fill="#257f7a" stroke="#7ee1d8" stroke-opacity=".3" stroke-width="1"/>
   <path d="M0 320h18v18H0z M20 320h18v18H20z M40 320h18v18H40z M60 320h18v18H60z" fill="#b68cff"/>
   <path d="M0 340h18v18H0z M20 340h18v18H20z M40 340h18v18H40z M60 340h18v18H60z" fill="#e9b86c"/>
   <path d="M0 360h18v18H0z M20 360h18v18H20z M40 360h18v18H40z M60 360h18v18H60z" fill="#63d9d0"/>
   <path d="M0 380h18v18H0z M20 380h18v18H20z M40 380h18v18H40z M60 380h18v18H60z" fill="#b68cff"/>
+  </g>
   <g opacity="1">
     <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.87;.91;.97;1" dur="32s" repeatCount="indefinite"/>
     <g transform="translate(0 -60)">
